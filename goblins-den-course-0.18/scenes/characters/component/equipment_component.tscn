@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dmfg86jn8qjol"]
+
+[ext_resource type="Script" path="res://scenes/characters/component/EquipmentComponent.cs" id="1_2kx4g"]
+
+[node name="EquipmentComponent" type="Node3D" unique_id=2139399618]
+script = ExtResource("1_2kx4g")

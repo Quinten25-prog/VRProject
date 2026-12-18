@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ShieldData" format=3 uid="uid://dwwgg8a4e5a5o"]
+
+[ext_resource type="PackedScene" uid="uid://dkhdwshp0w5tn" path="res://assets/meshes/shields/buckler.glb" id="1_3gggj"]
+[ext_resource type="Script" path="res://data/ShieldData.cs" id="1_jokwb"]
+
+[resource]
+script = ExtResource("1_jokwb")
+Name = "Buckler"
+Condition = 20
+MaxCondition = 20
+GlbMesh = ExtResource("1_3gggj")

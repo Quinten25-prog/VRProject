@@ -1,0 +1,180 @@
+[gd_scene format=3 uid="uid://37tccejpw454"]
+
+[ext_resource type="Script" path="res://scenes/ui/UI.cs" id="1_f5cxw"]
+[ext_resource type="Texture2D" uid="uid://bjp1lfkxpwqoj" path="res://assets/textures/cursor.png" id="1_u7n8c"]
+[ext_resource type="FontFile" uid="uid://c344fe0ani7r5" path="res://assets/fonts/my 3x5 tiny mono pixel font.ttf" id="3_aac20"]
+[ext_resource type="Texture2D" uid="uid://hd7jsctwhb1r" path="res://assets/textures/icons/icon-heart.png" id="4_g5kmx"]
+[ext_resource type="PackedScene" uid="uid://dbh0cjexla54w" path="res://scenes/ui/stat_indicator.tscn" id="5_0dwhk"]
+[ext_resource type="Texture2D" uid="uid://dvc1lt20y6cde" path="res://assets/textures/icons/icon-weapon.png" id="5_pfayw"]
+[ext_resource type="Texture2D" uid="uid://d2k25pc1q78hn" path="res://assets/textures/icons/icon-shield.png" id="6_7vp6q"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7n8c"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 100
+border_width_top = 100
+border_width_right = 100
+border_width_bottom = 100
+border_color = Color(0.46229482, 0.09185638, 0.118849866, 1)
+border_blend = true
+
+[node name="UI" type="CanvasLayer" unique_id=123153430]
+script = ExtResource("1_f5cxw")
+
+[node name="Cursor" type="TextureRect" parent="." unique_id=1135798550]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_u7n8c")
+stretch_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="HurtVignette" type="Panel" parent="." unique_id=120424258]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7n8c")
+metadata/_edit_lock_ = true
+
+[node name="HealthIcon" type="TextureRect" parent="." unique_id=137799481]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 48.0
+offset_bottom = 48.0
+texture = ExtResource("4_g5kmx")
+
+[node name="HealthIndicator" parent="." unique_id=444593229 instance=ExtResource("5_0dwhk")]
+unique_name_in_owner = true
+offset_left = 60.0
+offset_top = 24.0
+offset_right = 168.0
+offset_bottom = 40.0
+
+[node name="WeaponIcon" type="TextureRect" parent="." unique_id=874616063]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -98.0
+offset_right = 48.0
+offset_bottom = -66.0
+grow_vertical = 0
+texture = ExtResource("5_pfayw")
+
+[node name="WeaponIndicator" parent="." unique_id=2140088480 instance=ExtResource("5_0dwhk")]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_top = -88.0
+offset_right = 168.0
+offset_bottom = -72.0
+grow_vertical = 0
+
+[node name="ShieldIcon" type="TextureRect" parent="." unique_id=1672208824]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -48.0
+offset_right = 48.0
+offset_bottom = -16.0
+grow_vertical = 0
+texture = ExtResource("6_7vp6q")
+
+[node name="ShieldIndicator" parent="." unique_id=925420220 instance=ExtResource("5_0dwhk")]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_top = -40.0
+offset_right = 168.0
+offset_bottom = -24.0
+grow_vertical = 0
+
+[node name="DeathScreen" type="ColorRect" parent="." unique_id=178748000]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.4745098, 0, 0.003921569, 1)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="DeathScreen" unique_id=2107280873]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_aac20")
+theme_override_font_sizes/font_size = 36
+text = "YOU DIED!
+
+PRESS \"R\" TO RESTART"
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_lock_ = true
+
+[node name="ActionPanel" type="ColorRect" parent="." unique_id=1206415728]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -130.0
+offset_top = -88.0
+offset_right = 130.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.09411765, 0.078431375, 0.14509805, 1)
+
+[node name="ActionLabel" type="Label" parent="ActionPanel" unique_id=1180541945]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_aac20")
+theme_override_font_sizes/font_size = 26
+text = "[E] Pick Up"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="KeyContainer" type="HBoxContainer" parent="." unique_id=1060516033]
+unique_name_in_owner = true
+layout_direction = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -72.0
+offset_right = 240.0
+grow_vertical = 0

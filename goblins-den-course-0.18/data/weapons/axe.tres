@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://b85xdn0cdw6p1"]
+
+[ext_resource type="Script" path="res://data/WeaponData.cs" id="1_ccd1n"]
+[ext_resource type="PackedScene" uid="uid://cpnnn5ypdnt0y" path="res://assets/meshes/weapons/axe.glb" id="1_ev13c"]
+
+[resource]
+script = ExtResource("1_ccd1n")
+Name = "Axe"
+Condition = 25
+MaxCondition = 25
+DamageMin = 4
+DamageMax = 5
+ImpaleLocalTranslation = Vector3(0, 0, 1)
+ImpaleLocalRotation = 0.5
+Reach = 4.0
+ThrowRotationSpeed = 50.0
+ThrowMovementSpeed = 12.0
+GlbMesh = ExtResource("1_ev13c")

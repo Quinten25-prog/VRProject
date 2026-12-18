@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dvre4shd8agg2"]
+
+[ext_resource type="MeshLibrary" uid="uid://5befjqaqells" path="res://assets/meshlibs/walls-tiles.meshlib" id="1_43ixu"]
+[ext_resource type="Script" path="res://scenes/rooms/BaseRoom.cs" id="1_oxyh5"]
+[ext_resource type="MeshLibrary" uid="uid://dic1c2kqdhter" path="res://assets/meshlibs/ceilings-tiles.meshlib" id="2_4x8xk"]
+[ext_resource type="PackedScene" uid="uid://cxnteq1wr8c03" path="res://assets/meshes/collectibles/key.glb" id="4_ativ4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u6ncq"]
+
+[node name="BaseRoom" type="Node3D" unique_id=1869601789 node_paths=PackedStringArray("EditorKeyIndicatorMesh")]
+script = ExtResource("1_oxyh5")
+EditorKeyIndicatorMesh = NodePath("EditorKeyIndicator/Key")
+
+[node name="Ceilings" type="GridMap" parent="." unique_id=1924657198]
+unique_name_in_owner = true
+mesh_library = ExtResource("2_4x8xk")
+cell_size = Vector3(1, 1, 1)
+cell_center_y = false
+
+[node name="RoomNavigation" type="NavigationRegion3D" parent="." unique_id=434851523]
+use_edge_connections = false
+
+[node name="Floors" type="GridMap" parent="RoomNavigation" unique_id=1733117505]
+unique_name_in_owner = true
+mesh_library = ExtResource("1_43ixu")
+cell_size = Vector3(1, 1, 1)
+cell_center_y = false
+
+[node name="Enemies" type="Node3D" parent="." unique_id=2064123038]
+unique_name_in_owner = true
+
+[node name="AcidTraps" type="Node3D" parent="." unique_id=2113287424]
+
+[node name="Lights" type="Node3D" parent="." unique_id=68944341]
+
+[node name="Decor" type="Node3D" parent="." unique_id=1369690705]
+
+[node name="EditorKeyIndicator" parent="." unique_id=2108619820 instance=ExtResource("4_ativ4")]
+unique_name_in_owner = true
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 3.5, 0)
+
+[node name="Key" parent="EditorKeyIndicator" index="0" unique_id=130235742]
+surface_material_override/0 = SubResource("StandardMaterial3D_u6ncq")
+
+[editable path="EditorKeyIndicator"]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bmre07o38bl3s"]
+
+[ext_resource type="PackedScene" uid="uid://cx6sejxqnakyo" path="res://assets/meshes/weapons/shortsword.glb" id="1_joehd"]
+[ext_resource type="Script" path="res://data/WeaponData.cs" id="1_tc6ku"]
+
+[resource]
+script = ExtResource("1_tc6ku")
+Name = "Short Sword"
+Condition = 30
+MaxCondition = 30
+DamageMin = 3
+DamageMax = 5
+ImpaleLocalTranslation = Vector3(0, 0, 0.7)
+Reach = 3.5
+ThrowRotationSpeed = 40.0
+ThrowMovementSpeed = 10.0
+GlbMesh = ExtResource("1_joehd")

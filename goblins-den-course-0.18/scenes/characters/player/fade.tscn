@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cru6q34ij7gqu"]
+
+[ext_resource type="Script" uid="uid://cjsjboms60ybm" path="res://scenes/characters/player/Fade.cs" id="1_y5c56"]
+[ext_resource type="Shader" uid="uid://522u46k7i2e" path="res://globals/fade.gdshader" id="2_2orob"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_yu0op"]
+orientation = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ftow3"]
+render_priority = 90
+shader = ExtResource("2_2orob")
+shader_parameter/alpha = 0.0
+
+[node name="fade" type="Node3D" unique_id=1169162101]
+script = ExtResource("1_y5c56")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=781506463]
+mesh = SubResource("PlaneMesh_yu0op")
+surface_material_override/0 = SubResource("ShaderMaterial_ftow3")

@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://bkjv50xux8dtw"]
+
+[ext_resource type="PackedScene" uid="uid://cty2xvbejnvbg" path="res://scenes/characters/enemies/goblin.tscn" id="1_iksu5"]
+[ext_resource type="Texture2D" uid="uid://bjawxtb0tvosg" path="res://assets/textures/skin-kobold.png" id="2_pbw4t"]
+[ext_resource type="Resource" uid="uid://bmre07o38bl3s" path="res://data/weapons/shortsword.tres" id="3_pbw4t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qm4ye"]
+albedo_texture = ExtResource("2_pbw4t")
+backlight_enabled = true
+backlight = Color(0.9933693, 0.1564863, 0.19868895, 1)
+texture_filter = 0
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_pbw4t"]
+viewport_path = NodePath("Healthbar/SubViewport")
+
+[node name="Kobold" unique_id=1305714049 instance=ExtResource("1_iksu5")]
+
+[node name="character" parent="." index="1" unique_id=213930241]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, 0, 0, 0)
+
+[node name="Physical Bone Torso" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="0" unique_id=926438337]
+transform = Transform3D(1.1081321, -0.0676941, 0.045040805, 0.012580338, -0.4653398, -1.0088948, 0.08032995, 1.0066998, -0.4633257, -0.012101952, 0.90824383, 0.0658984)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.376075e-07, -4.336238e-06, 0.26866394)
+body_offset = Transform3D(1.1081321, -0.0676941, 0.045040805, 0.027882345, -0.26180607, -1.0794667, 0.07637893, 1.0777028, -0.2594054, -0.012101952, 0.29001266, 0.06969751)
+
+[node name="Physical Bone Head" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="1" unique_id=2054418634]
+transform = Transform3D(1.1110741, -0.009064136, -0.00041709057, 0.0023390013, 0.3354552, -1.0592602, 0.008767074, 1.0592241, 0.3354631, -0.024133338, 1.349425, 0.13648099)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.020914514, -0.10282399, 0.08690773)
+body_offset = Transform3D(1.1110741, -0.009064399, -0.00041708414, -0.00065585505, -0.029283583, -1.1107253, 0.0090502575, 1.1106882, -0.029287875, -0.024133366, 0.09353328, 0.11656147)
+
+[node name="Physical Bone UpperArm_R" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="2" unique_id=115735995]
+transform = Transform3D(-0.40126586, -0.008070364, 1.036093, -1.0222769, -0.17796046, -0.3973012, 0.16883095, -1.0967375, 0.05684337, 0.12421482, 1.1027826, -0.04036689)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017491335, -0.0664577, 0.0862599)
+body_offset = Transform3D(1.107896, 0.028053999, -0.07967784, 0.06520126, 0.3823333, 1.0412197, 0.053706385, -1.042882, 0.37958053, 0.028115988, -0.06326607, -0.10111073)
+
+[node name="Physical Bone LowerArm_R" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="3" unique_id=1881415201]
+transform = Transform3D(-0.67486835, -0.8800256, -0.06838001, -0.87449676, 0.6782962, -0.09868046, 0.11990089, -0.006118395, -1.104606, 0.27394086, 1.2150402, 0.25359207)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.020356141, -0.3599069, 0.3034674)
+body_offset = Transform3D(1.0781951, -0.24833469, -0.10195074, 0.046659216, -0.24219257, 1.0833904, -0.2643614, -1.0555763, -0.2245892, -0.08038652, -0.4168902, -0.30637228)
+
+[node name="Physical Bone UpperLeg_R" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="4" unique_id=459498679]
+transform = Transform3D(0.29690942, -0.8503605, -0.650615, -0.06844978, -0.6888607, 0.8691107, -1.0685165, -0.19216146, -0.23646256, 0.21036825, 0.5298052, 0.08668842)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.008575216, -0.027059456, 0.1704394)
+body_offset = Transform3D(-0.15746231, 1.0262706, 0.3956618, 0.43986553, 0.42509744, -0.9275663, -1.0081137, 0.025183067, -0.4665211, -0.04101631, 0.17336869, 0.071550235)
+
+[node name="Physical Bone LowerLeg_R" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="5" unique_id=1640093645]
+transform = Transform3D(0.25538293, -1.0443197, 0.2806136, 0.0733865, 0.3044061, 1.0660766, -1.0788708, -0.22649808, 0.13894117, 0.31838974, 0.17517719, 0.11843026)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14494142, 0.121775955, 0.076250285)
+body_offset = Transform3D(-0.15529317, 1.0044204, -0.44899702, -0.5520455, -0.46336916, -0.8456385, -0.9516827, 0.10488966, 0.5637978, -0.0655697, 0.20092168, 0.08217549)
+
+[node name="Physical Bone UpperArm_L" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="6" unique_id=1632498664]
+transform = Transform3D(-0.7338033, -0.035264164, 0.833581, 0.77881485, 0.36921194, 0.70121187, -0.29924613, 1.047381, -0.21911821, -0.2822555, 0.9781537, 0.027214132)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.037659395, 0.04031712, 0.10817033)
+body_offset = Transform3D(0.9196791, 0.19846885, 0.59107465, 0.52792555, -0.8082986, -0.55001515, 0.33174345, 0.7360924, -0.76333654, -0.106572986, 0.072202235, 0.040399984)
+
+[node name="Physical Bone LowerArm_L" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="7" unique_id=1459078601]
+transform = Transform3D(0.29008403, 0.10708117, -1.0672175, 1.0148902, -0.3850866, 0.23722239, -0.34701213, -1.0367304, -0.19834477, -0.13653134, 1.0863811, -0.1039064)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10265699, 0.114298, 0.30733362)
+body_offset = Transform3D(0.9890891, -0.3111953, 0.399286, 0.4267729, 0.98394835, -0.29030904, -0.2722804, 0.41179132, 0.9954196, 0.014391899, 0.020569615, -0.38094434)
+
+[node name="Physical Bone UpperLeg_L" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="8" unique_id=1531880812]
+transform = Transform3D(0.27152368, 0.86443746, 0.64311033, 0.053916045, -0.67328846, 0.882238, 1.0760744, -0.18438706, -0.20647871, -0.25180385, 0.4950921, 0.10468442)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00046975166, -0.011311306, 0.22044002)
+body_offset = Transform3D(-0.13666017, -1.0344726, -0.3817857, -0.42094633, 0.40451393, -0.9453787, 1.0191648, 0.028364047, -0.4416643, 0.072395414, 0.21277714, 0.09816009)
+
+[node name="Physical Bone LowerLeg_L" parent="character/Armature/Skeleton3D/PhysicalBoneSimulator3D" parent_id_path=PackedInt32Array(1194038126) index="9" unique_id=191693473]
+transform = Transform3D(0.23537014, 1.0319086, -0.3381323, -0.08793834, 0.3629609, 1.0464675, 1.0823289, -0.19491518, 0.15855704, -0.32667804, 0.1723624, 0.12131238)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1492092, 0.13097823, 0.067988954)
+body_offset = Transform3D(-0.13743386, -0.9803373, 0.5046002, 0.5681569, -0.49876168, -0.81425023, 0.94492275, 0.15730755, 0.56297815, 0.073589206, 0.20546117, 0.082111)
+
+[node name="Character" parent="character/Armature/Skeleton3D" parent_id_path=PackedInt32Array(213930241, 1184024332) index="3" unique_id=1191931240]
+surface_material_override/0 = SubResource("StandardMaterial3D_qm4ye")
+
+[node name="EquipmentComponent" parent="." index="2" unique_id=2139399618]
+ShieldData = null
+WeaponData = ExtResource("3_pbw4t")
+
+[node name="HealthComponent" parent="." index="6" unique_id=1052761881]
+MaxLife = 10
+CurrentLife = 10
+
+[node name="Healthbar" parent="." index="11" unique_id=1061245730]
+texture = SubResource("ViewportTexture_pbw4t")
+
+[editable path="character"]
